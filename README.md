@@ -7,7 +7,7 @@ This repository **automatically updates** the exchange rates of various currenci
 
 ---
 
-## 📅 Last Updated: **2026-12-05 06:31:09 UTC**
+## 📅 Last Updated: **2026-12-05 16:51:05 UTC**
 
 | 🌍 **Currency** | 🏳️ **Country**           | 💰 **Exchange Rate**        |
 |-----------------|--------------------------|-----------------------------|
@@ -26,7 +26,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | BDT             | Bangladesh                 | 1 BDT = 1.24 INR |
 | BGN             | Bulgaria                 | 1 BGN = 0.02 INR |
 | BHD             | Bahrain                 | 1 BHD = 0.00 INR |
-| BIF             | Burundi                 | 1 BIF = 30.12 INR |
+| BIF             | Burundi                 | 1 BIF = 30.11 INR |
 | BMD             | Bermuda                 | 1 BMD = 0.01 INR |
 | BND             | Brunei                 | 1 BND = 0.01 INR |
 | BOB             | Bolivia                 | 1 BOB = 0.12 INR |
@@ -45,7 +45,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | CLP             | Chile                 | 1 CLP = 10.34 INR |
 | CNH             | China (Offshore Yuan)                 | 1 CNH = 0.07 INR |
 | CNY             | China                 | 1 CNY = 0.07 INR |
-| COP             | Colombia                 | 1 COP = 35.08 INR |
+| COP             | Colombia                 | 1 COP = 34.80 INR |
 | CRC             | Costa Rica                 | 1 CRC = 4.42 INR |
 | CUC             | Cuba (Convertible Peso)                 | 1 CUC = 0.01 INR |
 | CUP             | Cuba                 | 1 CUP = 0.24 INR |
@@ -57,7 +57,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | DZD             | Algeria                 | 1 DZD = 1.39 INR |
 | EGP             | Egypt                 | 1 EGP = 0.54 INR |
 | ERN             | Eritrea                 | 1 ERN = 0.15 INR |
-| ETB             | Ethiopia                 | 1 ETB = 1.62 INR |
+| ETB             | Ethiopia                 | 1 ETB = 1.64 INR |
 | EUR             | European Union                 | 1 EUR = 0.01 INR |
 | FJD             | Fiji                 | 1 FJD = 0.02 INR |
 | FKP             | Falkland Islands                 | 1 FKP = 0.01 INR |
@@ -67,7 +67,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | GHS             | Ghana                 | 1 GHS = 0.12 INR |
 | GIP             | Gibraltar                 | 1 GIP = 0.01 INR |
 | GMD             | Gambia                 | 1 GMD = 0.74 INR |
-| GNF             | Guinea                 | 1 GNF = 88.50 INR |
+| GNF             | Guinea                 | 1 GNF = 88.47 INR |
 | GTQ             | Guatemala                 | 1 GTQ = 0.08 INR |
 | GYD             | Guyana                 | 1 GYD = 2.09 INR |
 | HKD             | Hong Kong                 | 1 HKD = 0.08 INR |
@@ -79,7 +79,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | ILS             | Israel                 | 1 ILS = 0.03 INR |
 | IMP             | Isle of Man                 | 1 IMP = 0.01 INR |
 | INR             | India                 | 1 INR = 0.93 INR |
-| IQD             | Iraq                 | 1 IQD = 15.13 INR |
+| IQD             | Iraq                 | 1 IQD = 15.12 INR |
 | IRR             | Iran                 | 1 IRR = 19838.05 INR |
 | ISK             | Iceland                 | 1 ISK = 1.27 INR |
 | JEP             | Jersey                 | 1 JEP = 0.01 INR |
@@ -88,15 +88,15 @@ This repository **automatically updates** the exchange rates of various currenci
 | JPY             | Japan                 | 1 JPY = 1.61 INR |
 | KES             | Kenya                 | 1 KES = 1.30 INR |
 | KGS             | Kyrgyzstan                 | 1 KGS = 0.87 INR |
-| KHR             | Cambodia                 | 1 KHR = 40.68 INR |
+| KHR             | Cambodia                 | 1 KHR = 40.63 INR |
 | KMF             | Comoros                 | 1 KMF = 4.55 INR |
 | KPW             | North Korea                 | 1 KPW = 9.00 INR |
 | KRW             | South Korea                 | 1 KRW = 13.17 INR |
 | KWD             | Kuwait                 | 1 KWD = 0.00 INR |
 | KYD             | Cayman Islands                 | 1 KYD = 0.01 INR |
 | KZT             | Kazakhstan                 | 1 KZT = 4.57 INR |
-| LAK             | Laos                 | 1 LAK = 225.74 INR |
-| LBP             | Lebanon                 | 1 LBP = 893.52 INR |
+| LAK             | Laos                 | 1 LAK = 225.67 INR |
+| LBP             | Lebanon                 | 1 LBP = 893.25 INR |
 | LKR             | Sri Lanka                 | 1 LKR = 3.32 INR |
 | LRD             | Liberia                 | 1 LRD = 1.63 INR |
 | LSL             | Lesotho                 | 1 LSL = 0.17 INR |
@@ -105,7 +105,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | LYD             | Libya                 | 1 LYD = 0.06 INR |
 | MAD             | Morocco                 | 1 MAD = 0.10 INR |
 | MDL             | Moldova                 | 1 MDL = 0.19 INR |
-| MGA             | Madagascar                 | 1 MGA = 46.22 INR |
+| MGA             | Madagascar                 | 1 MGA = 45.70 INR |
 | MKD             | North Macedonia                 | 1 MKD = 0.57 INR |
 | MMK             | Myanmar (Burma)                 | 1 MMK = 21.00 INR |
 | MNT             | Mongolia                 | 1 MNT = 36.15 INR |
@@ -131,12 +131,12 @@ This repository **automatically updates** the exchange rates of various currenci
 | PHP             | Philippines                 | 1 PHP = 0.64 INR |
 | PKR             | Pakistan                 | 1 PKR = 2.76 INR |
 | PLN             | Poland                 | 1 PLN = 0.04 INR |
-| PYG             | Paraguay                 | 1 PYG = 63.24 INR |
+| PYG             | Paraguay                 | 1 PYG = 63.22 INR |
 | QAR             | Qatar                 | 1 QAR = 0.04 INR |
 | RON             | Romania                 | 1 RON = 0.05 INR |
 | RSD             | Serbia                 | 1 RSD = 1.09 INR |
 | RUB             | Russia                 | 1 RUB = 0.83 INR |
-| RWF             | Rwanda                 | 1 RWF = 14.78 INR |
+| RWF             | Rwanda                 | 1 RWF = 14.77 INR |
 | SAR             | Saudi Arabia                 | 1 SAR = 0.04 INR |
 | SBD             | Solomon Islands                 | 1 SBD = 0.08 INR |
 | SCR             | Seychelles                 | 1 SCR = 0.14 INR |
@@ -162,11 +162,11 @@ This repository **automatically updates** the exchange rates of various currenci
 | TRY             | Turkey                 | 1 TRY = 0.51 INR |
 | TTD             | Trinidad and Tobago                 | 1 TTD = 0.07 INR |
 | TWD             | Taiwan                 | 1 TWD = 0.33 INR |
-| TZS             | Tanzania                 | 1 TZS = 26.80 INR |
+| TZS             | Tanzania                 | 1 TZS = 26.78 INR |
 | UAH             | Ukraine                 | 1 UAH = 0.45 INR |
-| UGX             | Uganda                 | 1 UGX = 42.85 INR |
+| UGX             | Uganda                 | 1 UGX = 42.84 INR |
 | UYU             | Uruguay                 | 1 UYU = 0.41 INR |
-| UZS             | Uzbekistan                 | 1 UZS = 120.48 INR |
+| UZS             | Uzbekistan                 | 1 UZS = 120.45 INR |
 | VES             | Unknown Country                 | 1 VES = 9.34 INR |
 | VND             | Vietnam                 | 1 VND = 260.89 INR |
 | VUV             | Vanuatu                 | 1 VUV = 1.22 INR |
