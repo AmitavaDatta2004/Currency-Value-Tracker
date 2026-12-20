@@ -7,12 +7,12 @@ This repository **automatically updates** the exchange rates of various currenci
 
 ---
 
-## 📅 Last Updated: **2026-12-20 14:07:05 UTC**
+## 📅 Last Updated: **2026-12-20 19:50:06 UTC**
 
 | 🌍 **Currency** | 🏳️ **Country**           | 💰 **Exchange Rate**        |
 |-----------------|--------------------------|-----------------------------|
 | AED             | United Arab Emirates                 | 1 AED = 0.04 INR |
-| AFN             | Afghanistan                 | 1 AFN = 0.67 INR |
+| AFN             | Afghanistan                 | 1 AFN = 0.66 INR |
 | ALL             | Albania                 | 1 ALL = 0.84 INR |
 | AMD             | Armenia                 | 1 AMD = 3.60 INR |
 | ANG             | Netherlands Antilles                 | 1 ANG = 0.02 INR |
@@ -80,7 +80,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | IMP             | Isle of Man                 | 1 IMP = 0.01 INR |
 | INR             | India                 | 1 INR = 0.92 INR |
 | IQD             | Iraq                 | 1 IQD = 15.21 INR |
-| IRR             | Iran                 | 1 IRR = 20323.34 INR |
+| IRR             | Iran                 | 1 IRR = 20323.33 INR |
 | ISK             | Iceland                 | 1 ISK = 1.28 INR |
 | JEP             | Jersey                 | 1 JEP = 0.01 INR |
 | JMD             | Jamaica                 | 1 JMD = 1.59 INR |
@@ -91,7 +91,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | KHR             | Cambodia                 | 1 KHR = 40.87 INR |
 | KMF             | Comoros                 | 1 KMF = 4.60 INR |
 | KPW             | North Korea                 | 1 KPW = 9.00 INR |
-| KRW             | South Korea                 | 1 KRW = 13.44 INR |
+| KRW             | South Korea                 | 1 KRW = 13.43 INR |
 | KWD             | Kuwait                 | 1 KWD = 0.00 INR |
 | KYD             | Cayman Islands                 | 1 KYD = 0.01 INR |
 | KZT             | Kazakhstan                 | 1 KZT = 4.66 INR |
@@ -144,7 +144,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | SEK             | Sweden                 | 1 SEK = 0.11 INR |
 | SGD             | Singapore                 | 1 SGD = 0.01 INR |
 | SHP             | Saint Helena                 | 1 SHP = 0.01 INR |
-| SLE             | Sierra Leone                 | 1 SLE = 0.24 INR |
+| SLE             | Sierra Leone                 | 1 SLE = 0.23 INR |
 | SLL             | Sierra Leone (Old Currency)                 | 1 SLL = 209.70 INR |
 | SOS             | Somalia                 | 1 SOS = 5.73 INR |
 | SRD             | Suriname                 | 1 SRD = 0.38 INR |
