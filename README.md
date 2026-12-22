@@ -7,7 +7,7 @@ This repository **automatically updates** the exchange rates of various currenci
 
 ---
 
-## 📅 Last Updated: **2026-12-22 15:36:06 UTC**
+## 📅 Last Updated: **2026-12-22 21:14:08 UTC**
 
 | 🌍 **Currency** | 🏳️ **Country**           | 💰 **Exchange Rate**        |
 |-----------------|--------------------------|-----------------------------|
@@ -17,7 +17,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | AMD             | Armenia                 | 1 AMD = 3.58 INR |
 | ANG             | Netherlands Antilles                 | 1 ANG = 0.02 INR |
 | AOA             | Angola                 | 1 AOA = 9.18 INR |
-| ARS             | Argentina                 | 1 ARS = 16.28 INR |
+| ARS             | Argentina                 | 1 ARS = 16.27 INR |
 | AUD             | Australia                 | 1 AUD = 0.02 INR |
 | AWG             | Aruba                 | 1 AWG = 0.02 INR |
 | AZN             | Azerbaijan                 | 1 AZN = 0.02 INR |
@@ -42,10 +42,10 @@ This repository **automatically updates** the exchange rates of various currenci
 | CDF             | Democratic Republic of the Congo                 | 1 CDF = 23.15 INR |
 | CHF             | Switzerland                 | 1 CHF = 0.01 INR |
 | CLF             | Chile                 | 1 CLF = 0.00 INR |
-| CLP             | Chile                 | 1 CLP = 10.14 INR |
+| CLP             | Chile                 | 1 CLP = 10.17 INR |
 | CNH             | China (Offshore Yuan)                 | 1 CNH = 0.07 INR |
 | CNY             | China                 | 1 CNY = 0.07 INR |
-| COP             | Colombia                 | 1 COP = 34.86 INR |
+| COP             | Colombia                 | 1 COP = 34.84 INR |
 | CRC             | Costa Rica                 | 1 CRC = 4.42 INR |
 | CUC             | Cuba (Convertible Peso)                 | 1 CUC = 0.01 INR |
 | CUP             | Cuba                 | 1 CUP = 0.24 INR |
@@ -74,13 +74,13 @@ This repository **automatically updates** the exchange rates of various currenci
 | HNL             | Honduras                 | 1 HNL = 0.27 INR |
 | HRK             | Croatia                 | 1 HRK = 0.07 INR |
 | HTG             | Haiti                 | 1 HTG = 1.31 INR |
-| HUF             | Hungary                 | 1 HUF = 3.43 INR |
-| IDR             | Indonesia                 | 1 IDR = 184.09 INR |
+| HUF             | Hungary                 | 1 HUF = 3.44 INR |
+| IDR             | Indonesia                 | 1 IDR = 184.05 INR |
 | ILS             | Israel                 | 1 ILS = 0.03 INR |
 | IMP             | Isle of Man                 | 1 IMP = 0.01 INR |
 | INR             | India                 | 1 INR = 0.93 INR |
 | IQD             | Iraq                 | 1 IQD = 15.16 INR |
-| IRR             | Iran                 | 1 IRR = 20323.33 INR |
+| IRR             | Iran                 | 1 IRR = 20323.34 INR |
 | ISK             | Iceland                 | 1 ISK = 1.27 INR |
 | JEP             | Jersey                 | 1 JEP = 0.01 INR |
 | JMD             | Jamaica                 | 1 JMD = 1.58 INR |
@@ -106,7 +106,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | MAD             | Morocco                 | 1 MAD = 0.10 INR |
 | MDL             | Moldova                 | 1 MDL = 0.19 INR |
 | MGA             | Madagascar                 | 1 MGA = 45.59 INR |
-| MKD             | North Macedonia                 | 1 MKD = 0.57 INR |
+| MKD             | North Macedonia                 | 1 MKD = 0.58 INR |
 | MMK             | Myanmar (Burma)                 | 1 MMK = 21.00 INR |
 | MNT             | Mongolia                 | 1 MNT = 36.25 INR |
 | MOP             | Macau                 | 1 MOP = 0.08 INR |
