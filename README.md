@@ -7,7 +7,7 @@ This repository **automatically updates** the exchange rates of various currenci
 
 ---
 
-## 📅 Last Updated: **2027-01-01 05:45:12 UTC**
+## 📅 Last Updated: **2027-01-01 16:26:08 UTC**
 
 | 🌍 **Currency** | 🏳️ **Country**           | 💰 **Exchange Rate**        |
 |-----------------|--------------------------|-----------------------------|
@@ -80,7 +80,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | IMP             | Isle of Man                 | 1 IMP = 0.01 INR |
 | INR             | India                 | 1 INR = 0.94 INR |
 | IQD             | Iraq                 | 1 IQD = 15.16 INR |
-| IRR             | Iran                 | 1 IRR = 20323.34 INR |
+| IRR             | Iran                 | 1 IRR = 20323.33 INR |
 | ISK             | Iceland                 | 1 ISK = 1.28 INR |
 | JEP             | Jersey                 | 1 JEP = 0.01 INR |
 | JMD             | Jamaica                 | 1 JMD = 1.58 INR |
@@ -108,7 +108,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | MGA             | Madagascar                 | 1 MGA = 46.29 INR |
 | MKD             | North Macedonia                 | 1 MKD = 0.58 INR |
 | MMK             | Myanmar (Burma)                 | 1 MMK = 21.00 INR |
-| MNT             | Mongolia                 | 1 MNT = 36.33 INR |
+| MNT             | Mongolia                 | 1 MNT = 36.29 INR |
 | MOP             | Macau                 | 1 MOP = 0.08 INR |
 | MRU             | Mauritania                 | 1 MRU = 0.41 INR |
 | MUR             | Mauritius                 | 1 MUR = 0.47 INR |
@@ -148,7 +148,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | SLL             | Sierra Leone (Old Currency)                 | 1 SLL = 209.70 INR |
 | SOS             | Somalia                 | 1 SOS = 5.72 INR |
 | SRD             | Suriname                 | 1 SRD = 0.37 INR |
-| SSP             | Unknown Country                 | 1 SSP = 60.53 INR |
+| SSP             | Unknown Country                 | 1 SSP = 60.51 INR |
 | STD             | São Tomé and Príncipe                 | 1 STD = 206.98 INR |
 | STN             | Unknown Country                 | 1 STN = 0.23 INR |
 | SVC             | El Salvador                 | 1 SVC = 0.09 INR |
@@ -169,7 +169,7 @@ This repository **automatically updates** the exchange rates of various currenci
 | UZS             | Uzbekistan                 | 1 UZS = 122.87 INR |
 | VES             | Unknown Country                 | 1 VES = 9.39 INR |
 | VND             | Vietnam                 | 1 VND = 260.30 INR |
-| VUV             | Vanuatu                 | 1 VUV = 1.23 INR |
+| VUV             | Vanuatu                 | 1 VUV = 1.24 INR |
 | WST             | Samoa                 | 1 WST = 0.03 INR |
 | XAF             | Unknown Country                 | 1 XAF = 6.22 INR |
 | XAG             | Unknown Country                 | 1 XAG = 0.00 INR |
